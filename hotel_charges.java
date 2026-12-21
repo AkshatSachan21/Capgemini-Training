@@ -38,5 +38,3 @@ public class hotel_charges {
         }
     }
 
-
-}
