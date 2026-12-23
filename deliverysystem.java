@@ -26,7 +26,7 @@ public class deliverysystem {
                 tier = "Tier-1 Urgent";
             }
             else if (score >= 40) {
-                tier = "Tier-2 Fast";
+                tier = "Tier-2 Fast";//
             }
             else {
                 tier = "Tier-3 Standard";
